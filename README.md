@@ -81,6 +81,7 @@ uvicorn backend.main:app --reload
 ```
 
 Backend:
+
 - API root: http://127.0.0.1:8000/
 - Health check: http://127.0.0.1:8000/health
 - Interactive API docs: http://127.0.0.1:8000/docs

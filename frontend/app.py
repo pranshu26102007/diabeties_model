@@ -10,7 +10,7 @@ st.set_page_config(
     initial_sidebar_state="expanded",
 )
 
-API_URL = os.getenv("API_URL", "http://127.0.0.1:8000")
+API_URL = os.getenv("API_URL", "https://diabeties-model-lin6a1frg-pranshu-8b9b.vercel.app/")
 
 st.markdown("""
 <style>
